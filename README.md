@@ -12,7 +12,7 @@
 
 # 🏆 Результат
 
-**Лучший результат на Kaggle**
+**Мой лучший результат на Kaggle**
 
 * 📈 **Score (RMSE):** **0.13504**
 * 🥇 **Competition:** House Prices: Advanced Regression Techniques
